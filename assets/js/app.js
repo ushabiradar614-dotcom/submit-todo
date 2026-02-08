@@ -58,6 +58,9 @@ const onEdit =(ele)=> {
 
 const onRemove = (ele)=>{
 	
+
+		
+
 	let getConfirm = confirm(`Are you sure, you want to remove this todoItem`)
 	cl(getConfirm)
 	
@@ -76,8 +79,6 @@ const onRemove = (ele)=>{
 		 
 	}
 }
-
-
 const ontodoSubmit =(eve)=>{
 	eve.preventDefault()
 	// cl(`submited!!`)
@@ -130,7 +131,6 @@ const onTodoUpdate = (eve)=>{
 	
 	updateTodoBtn.classList.add("d-none")
 	addTodoBtn.classList.remove("d-none")
-
 	
 }
 todoForm.addEventListener("submit",ontodoSubmit)
